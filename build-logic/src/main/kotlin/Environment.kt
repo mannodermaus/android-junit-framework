@@ -40,8 +40,9 @@ enum class SupportedAgp(
     AGP_9_2("9.2.1", gradle = "9.4.1"),
     AGP_9_3("9.3.3", gradle = "9.5.0"),
     AGP_9_4("9.4.1", gradle = "9.6.0"),
-    AGP_9_5("9.5.2", gradle = "9.6.0"),
-    AGP_9_6("9.6.0-alpha06", gradle = "9.8.2"),
+    AGP_9_5("9.5.3", gradle = "9.6.0"),
+    AGP_9_6("9.6.0-rc01", gradle = "9.9.3"),
+    AGP_9_7("9.7.0-alpha01", gradle = "9.9.3"),
     ;
 
     companion object {
